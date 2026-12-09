@@ -1,0 +1,337 @@
+{
+  "model": "huber",
+  "models": {
+    "linear_onehot": {
+      "name": "Linear regression (original notebook setup)",
+      "test": {
+        "mae": 0.452,
+        "rmse": 1.804,
+        "r2": 0.7696,
+        "within_1": 0.9856,
+        "within_2": 0.9947,
+        "median_abs_error": 0.291
+      },
+      "cv_mae": 0.487
+    },
+    "polynomial": {
+      "name": "Polynomial (degree 2) + ridge",
+      "test": {
+        "mae": 0.563,
+        "rmse": 1.847,
+        "r2": 0.7586,
+        "within_1": 0.9236,
+        "within_2": 0.9924,
+        "median_abs_error": 0.368
+      },
+      "cv_mae": 0.62
+    },
+    "boosting": {
+      "name": "Gradient boosting",
+      "test": {
+        "mae": 0.821,
+        "rmse": 1.97,
+        "r2": 0.7254,
+        "within_1": 0.7549,
+        "within_2": 0.9614,
+        "median_abs_error": 0.57
+      },
+      "cv_mae": 0.833
+    },
+    "linear": {
+      "name": "Linear regression (ordered levels)",
+      "test": {
+        "mae": 0.446,
+        "rmse": 1.8,
+        "r2": 0.7707,
+        "within_1": 0.9902,
+        "within_2": 0.9947,
+        "median_abs_error": 0.296
+      },
+      "cv_mae": 0.483
+    },
+    "huber": {
+      "name": "Robust linear regression (Huber)",
+      "test": {
+        "mae": 0.406,
+        "rmse": 1.8,
+        "r2": 0.7707,
+        "within_1": 0.9924,
+        "within_2": 0.9947,
+        "median_abs_error": 0.268
+      },
+      "cv_mae": 0.444,
+      "test_without_anomalies": {
+        "mae": 0.28,
+        "rmse": 0.334,
+        "r2": 0.99,
+        "within_1": 0.9977,
+        "within_2": 1.0,
+        "median_abs_error": 0.268
+      }
+    }
+  },
+  "interval_points": 0.59,
+  "anomalies": {
+    "count_test": 7,
+    "test_size": 1322,
+    "mean_extra_points": 23.9
+  },
+  "typical": {
+    "Hours_Studied": 20.0,
+    "Attendance": 80.0,
+    "Sleep_Hours": 7.0,
+    "Previous_Scores": 75.0,
+    "Tutoring_Sessions": 1.0,
+    "Physical_Activity": 3.0,
+    "Parental_Involvement": "Medium",
+    "Access_to_Resources": "Medium",
+    "Motivation_Level": "Medium",
+    "Family_Income": "Low",
+    "Teacher_Quality": "Medium",
+    "Parental_Education_Level": "High School",
+    "Distance_from_Home": "Near",
+    "Extracurricular_Activities": "Yes",
+    "Internet_Access": "Yes",
+    "School_Type": "Public",
+    "Peer_Influence": "Positive",
+    "Learning_Disabilities": "No",
+    "Gender": "Male"
+  },
+  "ranges": {
+    "Hours_Studied": {
+      "min": 1,
+      "max": 44
+    },
+    "Attendance": {
+      "min": 60,
+      "max": 100
+    },
+    "Sleep_Hours": {
+      "min": 4,
+      "max": 10
+    },
+    "Previous_Scores": {
+      "min": 50,
+      "max": 100
+    },
+    "Tutoring_Sessions": {
+      "min": 0,
+      "max": 8
+    },
+    "Physical_Activity": {
+      "min": 0,
+      "max": 6
+    }
+  },
+  "ordinal": {
+    "Parental_Involvement": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Access_to_Resources": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Motivation_Level": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Family_Income": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Teacher_Quality": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Parental_Education_Level": [
+      "High School",
+      "College",
+      "Postgraduate"
+    ],
+    "Distance_from_Home": [
+      "Near",
+      "Moderate",
+      "Far"
+    ]
+  },
+  "nominal": {
+    "Extracurricular_Activities": [
+      "No",
+      "Yes"
+    ],
+    "Internet_Access": [
+      "No",
+      "Yes"
+    ],
+    "School_Type": [
+      "Public",
+      "Private"
+    ],
+    "Peer_Influence": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "Learning_Disabilities": [
+      "No",
+      "Yes"
+    ],
+    "Gender": [
+      "Male",
+      "Female"
+    ]
+  },
+  "numeric": [
+    "Hours_Studied",
+    "Attendance",
+    "Sleep_Hours",
+    "Previous_Scores",
+    "Tutoring_Sessions",
+    "Physical_Activity"
+  ],
+  "dataset": {
+    "rows": 6607,
+    "missing": {
+      "Teacher_Quality": 78,
+      "Parental_Education_Level": 90,
+      "Distance_from_Home": 67
+    },
+    "score_mean": 67.24,
+    "score_std": 3.89,
+    "score_min": 55,
+    "score_max": 101,
+    "source": "Kaggle: Student Performance Factors"
+  },
+  "original_notebook": {
+    "linear": {
+      "rmse": 1.804,
+      "r2": 0.7696
+    },
+    "polynomial": {
+      "rmse": 1.891,
+      "r2": 0.7471
+    },
+    "readme_claimed": {
+      "linear": {
+        "rmse": 2.05,
+        "r2": 0.74
+      },
+      "polynomial": {
+        "rmse": 1.89,
+        "r2": 0.75
+      }
+    }
+  },
+  "score_percentiles": [
+    55.0,
+    59.0,
+    60.0,
+    61.0,
+    61.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    63.0,
+    63.0,
+    63.0,
+    63.0,
+    63.0,
+    63.0,
+    64.0,
+    64.0,
+    64.0,
+    64.0,
+    64.0,
+    64.0,
+    64.0,
+    65.0,
+    65.0,
+    65.0,
+    65.0,
+    65.0,
+    65.0,
+    65.0,
+    65.0,
+    65.0,
+    65.0,
+    65.0,
+    66.0,
+    66.0,
+    66.0,
+    66.0,
+    66.0,
+    66.0,
+    66.0,
+    66.0,
+    66.0,
+    66.0,
+    66.0,
+    67.0,
+    67.0,
+    67.0,
+    67.0,
+    67.0,
+    67.0,
+    67.0,
+    67.0,
+    67.0,
+    67.0,
+    67.0,
+    68.0,
+    68.0,
+    68.0,
+    68.0,
+    68.0,
+    68.0,
+    68.0,
+    68.0,
+    68.0,
+    68.0,
+    68.0,
+    69.0,
+    69.0,
+    69.0,
+    69.0,
+    69.0,
+    69.0,
+    69.0,
+    69.0,
+    69.0,
+    69.0,
+    70.0,
+    70.0,
+    70.0,
+    70.0,
+    70.0,
+    70.0,
+    70.0,
+    70.0,
+    71.0,
+    71.0,
+    71.0,
+    71.0,
+    71.0,
+    71.0,
+    72.0,
+    72.0,
+    72.0,
+    72.0,
+    72.0,
+    73.0,
+    73.0,
+    74.0,
+    74.0,
+    76.0,
+    101.0
+  ],
+  "sklearn_version": "1.9.1",
+  "trained_at": "2026-12-08 20:33 UTC",
+  "trained_in_seconds": 5.6
+}
