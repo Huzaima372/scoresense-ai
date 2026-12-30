@@ -22,6 +22,13 @@ scoresense-ai/
 └── render.yaml
 ```
 
+### Try a controlled comparison
+
+Use the [ScoreSense AI project overview](https://aneeqorax.site/work/scoresense-ai/)
+to plan a comparison. In the app, keep 18 inputs fixed and change only study hours.
+Record both estimates, then reset the form before testing another factor.
+The difference describes the model’s response and does not establish cause and effect.
+
 ## Results (same 80/20 split as the notebook: 1,322 test students)
 
 | Model | MAE (points) | RMSE | R² | Within ±1 point | 5-fold CV MAE |
